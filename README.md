@@ -4,7 +4,7 @@
 
 email| rosesmyer@icloud.com
 
-A passionate student studying Econonics (and maybe mathmatics if time gives way). I am interested in how machine learning and data science can improve economic models and research.
+A passionate student studying Econonics (and mathmatics if time gives way). I am interested in how machine learning and data science can improve economic models and research.
 
  **Education**: Bachelor of Arts in Economics @ Columbia
  **Experience**: Individual projects, NYU AI Camp, Cornell BreakThrough Tech  
@@ -13,7 +13,7 @@ A passionate student studying Econonics (and maybe mathmatics if time gives way)
  
  **Projects**:  
 - [Tweet Sentiment Analysis](https://github.com/RoseMyer/tsla-sentiment-analysis)
-  This project focuses on building a sentiment analysis model using an SVM classifier to analyze customer feedback.
+  This project focuses on building a sentiment analysis model using LSTM model in attempt to find correlation with stock prices and public sentiment. Captured setiment throughout the day via web scraping and compared values with stock price. After data gathering, conducted model predictions of stock prices an hr, two hrs and a day after sentiment capturing. The result found no alpha correlation with tweet sentiments, however this project was limited in data. Project could have shown different results if one paid for more data extraction. 
   
 - [Realitvity AI Studio](https://github.com/kavya-adusu/relativity1A)
   This project was a semester-long study focused on potential bias in frontier models, specifically examining whether women with children were discriminated against compared to other 
