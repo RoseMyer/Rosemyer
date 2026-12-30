@@ -4,7 +4,7 @@
 
 email| rosesmyer@icloud.com
 
-A passionate student studying Econonics (and mathmatics if time gives way). I am interested in how machine learning and data science can improve economic models and research.
+A passionate student studying Econonics. I am interested in how machine learning and data science can improve economic models and research.
 
  **Education**: Bachelor of Arts in Economics @ Columbia
  **Experience**: Individual projects, NYU AI Camp, Cornell BreakThrough Tech  
